@@ -136,7 +136,7 @@ Durante o desenvolvimento deste projeto, foram consolidados os seguintes conheci
 
 ## 👨‍🎓 Autor
 
-**[Seu Nome Completo]**
+**Monniky Ribeiro**
 
 - Curso: Programador Full Stack
 - Instituição: SENAI
